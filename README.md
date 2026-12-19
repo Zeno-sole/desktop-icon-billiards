@@ -1,5 +1,7 @@
 # 桌面图标台球 · Desktop Icon Billiards
 
+> **DDE / Linux 原生版**：本分支新增了适配 Deepin / UOS DDE 桌面环境的 PyQt6 实现，入口为 `./run-dde.sh`，详细说明与实机截图见 [README-DDE.md](README-DDE.md)。下方 Windows 版源码、构建和文档保持不变。
+
 **把 Windows 桌面图标摆成一局台球。** 在桌面上移动鼠标瞄准，按住左键蓄力，松手击球。图标保留自己的缩略图，会滚动、碰撞和入袋。退出后，桌面恢复原样。
 
 Windows 10 / 11 x64 · 单文件 EXE · MIT
